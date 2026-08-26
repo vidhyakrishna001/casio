@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Casino Lobby - ProBet</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#5c647a",
+                    "inverse-on-surface": "#eff1f3",
+                    "surface-bright": "#f7f9fb",
+                    "surface-tint": "#006d3e",
+                    "inverse-primary": "#00e388",
+                    "on-secondary-fixed": "#131b2e",
+                    "surface-variant": "#e0e3e5",
+                    "error-container": "#ffdad6",
+                    "surface-container-low": "#f2f4f6",
+                    "tertiary-fixed-dim": "#f2be5f",
+                    "on-primary-fixed": "#00210f",
+                    "tertiary-container": "#ffca69",
+                    "secondary": "#565e74",
+                    "outline": "#6b7b6e",
+                    "surface-dim": "#d8dadc",
+                    "background": "#f7f9fb",
+                    "secondary-fixed-dim": "#bec6e0",
+                    "on-surface": "#191c1e",
+                    "on-surface-variant": "#3b4a3f",
+                    "on-secondary-fixed-variant": "#3f465c",
+                    "secondary-fixed": "#dae2fd",
+                    "inverse-surface": "#2d3133",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed": "#271900",
+                    "primary": "#006d3e",
+                    "on-background": "#191c1e",
+                    "on-primary-container": "#00683b",
+                    "surface-container-high": "#e6e8ea",
+                    "surface-container": "#eceef0",
+                    "tertiary": "#7c5800",
+                    "outline-variant": "#bacbbc",
+                    "primary-fixed-dim": "#00e388",
+                    "primary-container": "#00f090",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-container": "#775400",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed": "#58ffa5",
+                    "secondary-container": "#dae2fd",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed": "#ffdea8",
+                    "surface": "#f7f9fb",
+                    "on-error-container": "#93000a",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-tertiary-fixed-variant": "#5e4200",
+                    "on-primary-fixed-variant": "#00522e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "input-gap": "8px",
+                    "base": "4px",
+                    "gutter": "16px",
+                    "card-padding": "16px",
+                    "container-margin": "24px"
+            },
+            "fontFamily": {
+                    "body-md": [
+                            "Inter"
+                    ],
+                    "odds-mobile": [
+                            "Inter"
+                    ],
+                    "metadata": [
+                            "Inter"
+                    ],
+                    "headline-sm": [
+                            "Inter"
+                    ],
+                    "display-odds": [
+                            "Inter"
+                    ],
+                    "headline-lg": [
+                            "Inter"
+                    ]
+            },
+            "fontSize": {
+                    "body-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "odds-mobile": [
+                            "18px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "metadata": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.01em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "headline-sm": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "display-odds": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-lg": [
+                            "20px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "600"
+                            }
+                    ]
+            }
+          },
+        }
+      }
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen flex antialiased">
+<!-- SideNavBar (Desktop) -->
+<aside class="hidden md:flex flex-col py-6 bg-surface-container-lowest dark:bg-inverse-surface text-primary dark:text-inverse-primary font-body-md text-body-md h-screen w-64 fixed left-0 top-0 border-r border-outline-variant dark:border-outline flat no shadows z-40 transition-all duration-200 ease-in-out">
+<div class="px-gutter mb-8">
+<span class="text-headline-sm font-headline-sm text-on-surface font-bold tracking-tight">ProBet</span>
+</div>
+<nav class="flex-1 space-y-2 px-4">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant dark:text-on-secondary-container hover:bg-surface-container-high dark:hover:bg-secondary-container/20 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">sports_soccer</span>
+<span class="font-body-md text-body-md">Sports</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-primary font-bold border-r-4 border-primary bg-primary-container/10 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">casino</span>
+<span class="font-body-md text-body-md">Casino</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant dark:text-on-secondary-container hover:bg-surface-container-high dark:hover:bg-secondary-container/20 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">receipt_long</span>
+<span class="font-body-md text-body-md">My Bets</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant dark:text-on-secondary-container hover:bg-surface-container-high dark:hover:bg-secondary-container/20 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">person</span>
+<span class="font-body-md text-body-md">Account</span>
+</a>
+</nav>
+<div class="px-4 mt-auto space-y-4">
+<div class="p-4 bg-surface-container-low rounded-xl">
+<div class="flex items-center gap-3 mb-3">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold">PM</div>
+<div>
+<p class="font-headline-sm text-headline-sm text-on-surface">Premium Member</p>
+<p class="font-metadata text-metadata text-secondary">Verified Account</p>
+</div>
+</div>
+<button class="w-full py-2 bg-primary text-on-primary rounded-lg font-body-md text-body-md hover:bg-surface-tint transition-colors">Refer a Friend</button>
+</div>
+<div class="flex flex-col gap-2 pt-4 border-t border-outline-variant/30">
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-on-surface-variant dark:text-on-secondary-container hover:bg-surface-container-high dark:hover:bg-secondary-container/20 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 0;">settings</span>
+<span class="font-body-md text-body-md">Settings</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-on-surface-variant dark:text-on-secondary-container hover:bg-surface-container-high dark:hover:bg-secondary-container/20 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 0;">headset_mic</span>
+<span class="font-body-md text-body-md">Support</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content Wrapper -->
+<main class="flex-1 w-full md:ml-64 flex flex-col min-h-screen pb-20 md:pb-0">
+<!-- TopNavBar -->
+<header class="flex justify-between items-center px-gutter w-full sticky top-0 z-50 bg-surface dark:bg-surface text-primary dark:text-inverse-primary font-body-md text-body-md w-full h-16 border-b border-outline-variant dark:border-outline flat no shadows">
+<div class="flex items-center gap-4">
+<span class="md:hidden text-headline-lg font-headline-lg text-primary dark:text-inverse-primary tracking-tight font-extrabold">ProBet</span>
+</div>
+<nav class="hidden md:flex items-center h-full gap-6">
+<a class="h-full flex items-center text-secondary dark:text-secondary-fixed-dim hover:bg-surface-container-low transition-colors px-2 cursor-pointer active:scale-95" href="#">Live</a>
+<a class="h-full flex items-center text-primary font-semibold border-b-2 border-primary pb-1 hover:bg-surface-container-low transition-colors px-2 cursor-pointer active:scale-95" href="#">Promotions</a>
+<a class="h-full flex items-center text-secondary dark:text-secondary-fixed-dim hover:bg-surface-container-low transition-colors px-2 cursor-pointer active:scale-95" href="#">VIP</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="hidden md:inline font-metadata text-metadata text-secondary bg-surface-container-low px-3 py-1.5 rounded-full">Balance: $1,250.00</span>
+<button class="bg-primary text-on-primary px-4 py-2 rounded-lg font-body-md text-body-md font-semibold hover:bg-surface-tint transition-colors shadow-sm">Deposit</button>
+</div>
+</header>
+<!-- Canvas -->
+<div class="p-4 md:p-container-margin max-w-7xl mx-auto w-full space-y-8">
+<!-- Featured Promotions Carousel -->
+<section class="relative w-full rounded-xl overflow-hidden bg-surface-container-lowest border border-outline-variant h-48 md:h-64 shadow-sm group">
+<div class="bg-cover bg-center w-full h-full absolute inset-0 opacity-20" data-alt="A sleek, modern digital banner for a high-end online casino promotion. The background features deep charcoal tones with geometric neon green accents, glowing subtly. Sharp, professional lighting highlights a minimalist stack of stylized casino chips and premium playing cards arranged diagonally. The overall aesthetic is clean, fintech-inspired, and sophisticated, avoiding traditional flashy Vegas cliches." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCg7Py7GVcvH5Y3HyMMlp8DcxH_tX5vA2A5xOXitFjzYeKJ9BVSKrS_w0Mlk4lJojWO0vPuFweGadELZTDAZKwxUQkgMxjABoDQKS9NbUYR-njOgYo3O_ImeCCmb2FaBqN0ZUK1X4kDTCD5WKC9PbTZj74bjvGAbtA6D8tEAEDpWs9ngU0of9KuraKOZcmQHbgVmHOzrw3lvbp51lCu8jQ9jOFDw50tPqw5oxhe8ZeYI2K9MNcBHv4T')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-inverse-surface/90 to-transparent flex flex-col justify-center p-6 md:p-8">
+<span class="inline-block px-3 py-1 bg-primary text-on-primary font-metadata text-metadata rounded-full w-fit mb-3 uppercase tracking-wider">New Players</span>
+<h1 class="font-display-odds text-display-odds text-on-primary mb-2">100% Deposit Match up to $500</h1>
+<p class="font-body-md text-body-md text-surface-variant max-w-md mb-6">Boost your bankroll on premium slots and live dealer tables.</p>
+<button class="bg-primary-container text-on-primary-container font-headline-sm text-headline-sm px-6 py-2.5 rounded-lg w-fit hover:bg-primary-fixed transition-colors">Claim Offer</button>
+</div>
+<!-- Carousel Dots -->
+<div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<div class="w-2 h-2 rounded-full bg-surface-variant/50"></div>
+<div class="w-2 h-2 rounded-full bg-surface-variant/50"></div>
+</div>
+</section>
+<!-- Categories -->
+<section>
+<div class="flex items-center justify-between mb-4">
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Casino Games</h2>
+</div>
+<div class="flex gap-4 overflow-x-auto pb-4 hide-scrollbar">
+<button class="flex items-center gap-2 px-5 py-2.5 bg-primary-container/10 border border-primary text-primary rounded-full whitespace-nowrap transition-colors">
+<span class="material-symbols-outlined text-[18px]">casino</span>
+<span class="font-body-md text-body-md font-semibold">All Games</span>
+</button>
+<button class="flex items-center gap-2 px-5 py-2.5 bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:bg-surface-container-low rounded-full whitespace-nowrap transition-colors">
+<span class="material-symbols-outlined text-[18px]">animated_images</span>
+<span class="font-body-md text-body-md font-medium">Slots</span>
+</button>
+<button class="flex items-center gap-2 px-5 py-2.5 bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:bg-surface-container-low rounded-full whitespace-nowrap transition-colors">
+<span class="material-symbols-outlined text-[18px]">playing_cards</span>
+<span class="font-body-md text-body-md font-medium">Table Games</span>
+</button>
+<button class="flex items-center gap-2 px-5 py-2.5 bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:bg-surface-container-low rounded-full whitespace-nowrap transition-colors">
+<div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div>
+<span class="font-body-md text-body-md font-medium">Live Casino</span>
+</button>
+</div>
+</section>
+<!-- Game Grid -->
+<section class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+<!-- Game Card 1 -->
+<a class="group block bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden hover:border-primary transition-colors" href="#">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="A stylized, minimalist digital illustration for an online slot game titled 'Neon Fruits'. The image shows highly geometric, simplified shapes of cherries and a bell rendered in glowing neon green and crisp white against a stark, light gray background. The lighting is flat and modern, focusing on clean lines and a professional, fintech-like presentation rather than flashy 3D renders." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAAe9tNOVre1lSbAX71xOI3RRIrYxb0NUF1iqswHJLmvf-y-sps4YS4NTwlTYsCc6pVyDZnqyWPC3_Rq1E7d0DGiEpZhkBS6VvmAo5oLOCWzvoCOTbm_QK8oILxEld_te8fWwNvfxCC_bGWVsV-klujrpeQ1UdReZOTSxY1ESUKgiVlGt5DmqmnTiTePKhqry8AKAKz9XKxlTr__fccthWvnWbOu6_BEm9SMugQZdbVk_sKNh-T7FsB')"></div>
+</div>
+<div class="p-3">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Neon Fruits</h3>
+<p class="font-metadata text-metadata text-secondary mt-1">Slots • 96.5% RTP</p>
+</div>
+</a>
+<!-- Game Card 2 -->
+<a class="group block bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden hover:border-primary transition-colors" href="#">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="A clean, modern top-down view of a Blackjack table specifically designed for a minimalist digital casino interface. The felt is a subtle, desaturated charcoal gray rather than traditional green. A crisp, white, sans-serif '21' is painted cleanly on the surface. Two stylized, minimalist playing cards (an Ace and a Jack) lay on the table. The aesthetic is extremely clean, well-lit, and professional, resembling high-end financial software." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBjGd5mZHX3MNW69_EnW-0maKR5KKKPi3IRepWyoD-L07KTGoAb1BtoBw5RGl4H-XgcrEC2KAArrPTK4FyuE1zS2vaG0yCRMZE9gpxDXoYo7iG9IadLfCjtNvxIB7DdfbInW-MjJ4Vgyy0k5YxlWxXQAE2u0GH50TTDLg94WmWBBqxpCocUndwPLzGmBqNPf8YIuOIJBcTiNb9eoEPZ7kSPF68CL7WH6ksaQf-DuspJwQs6qA-aIjm7')"></div>
+</div>
+<div class="p-3">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Pro Blackjack</h3>
+<p class="font-metadata text-metadata text-secondary mt-1">Table Game</p>
+</div>
+</a>
+<!-- Game Card 3 -->
+<a class="group block bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden hover:border-primary transition-colors" href="#">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="A sophisticated, minimalist rendering of a European Roulette wheel designed for a modern app interface. The wheel is shown from a slight angle, constructed from matte black and brushed steel materials, devoid of reflective glare or flashy wooden textures. A single, crisp white ball rests in a slot. The background is a clean, bright #F8FAFC. The lighting is soft and even, creating a highly professional and trustworthy visual tone." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC21Va_98evrVfjMjnIkqSu0uZ3AkqJ-NVQ00zwLYM8Aftg6cHX3uMIdKyT15s5PjzxfAmcO0xnX60LzObxW_OS8xS51eqyoM8z7INmFMNkOkVDIQYYZ5ZHtqIse_PWVKu57yLUP_C78byjyamixmFoQkM9V3vVX-6sSeD7TpqZ6_6UkeGzhOnKLW3ROXHZ7XB2534fC-16D8ddXvMVdXuijy4HgCo2ZpmSfi92JQk1GZfmaIoy7FNM')"></div>
+</div>
+<div class="p-3">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">European Roulette</h3>
+<div class="w-2 h-2 rounded-full bg-primary animate-pulse ml-2 flex-shrink-0"></div>
+</div>
+<p class="font-metadata text-metadata text-secondary mt-1">Live Dealer</p>
+</div>
+</a>
+<!-- Game Card 4 -->
+<a class="group block bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden hover:border-primary transition-colors" href="#">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="A minimalist digital illustration for an online Baccarat game. The image features clean, sharp-edged vector shapes of playing cards laid out in a 'Player' and 'Banker' arrangement on a stark white and light gray background. Thin, subtle green lines frame the betting areas. The style is strictly flat design with no textures or shadows, exuding a high-speed, data-driven betting environment aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA5CrdwDW44X8XewEhEMPwhlLNygSKh3PjVVSsPpeBHa0_FHptAzhHnMLaChSBWe-6YaeuhB-Au7qaHVlc1oBQmsvIwzZENkh3yG_NC4iDg5qoewpz7Ozr6dkkJt-8vE0-omRs73qLZlJZKH99Y0SM1FE3nX-UrqZBmBoqM4rtbOS-gLvj81nl77zypTpOOzc-c1pFjMI2m_O-wGE-gXkbn89nHYRpK-hx9jwhLHagpjubrmIOrR6qW')"></div>
+</div>
+<div class="p-3">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Speed Baccarat</h3>
+<p class="font-metadata text-metadata text-secondary mt-1">Live Dealer</p>
+</div>
+</a>
+</section>
+</div>
+</main>
+<style>
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</body></html>

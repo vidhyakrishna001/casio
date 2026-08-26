@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ProBet - Account Management</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#5c647a",
+                        "inverse-on-surface": "#eff1f3",
+                        "surface-bright": "#f7f9fb",
+                        "surface-tint": "#006d3e",
+                        "inverse-primary": "#00e388",
+                        "on-secondary-fixed": "#131b2e",
+                        "surface-variant": "#e0e3e5",
+                        "error-container": "#ffdad6",
+                        "surface-container-low": "#f2f4f6",
+                        "tertiary-fixed-dim": "#f2be5f",
+                        "on-primary-fixed": "#00210f",
+                        "tertiary-container": "#ffca69",
+                        "secondary": "#565e74",
+                        "outline": "#6b7b6e",
+                        "surface-dim": "#d8dadc",
+                        "background": "#f7f9fb",
+                        "secondary-fixed-dim": "#bec6e0",
+                        "on-surface": "#191c1e",
+                        "on-surface-variant": "#3b4a3f",
+                        "on-secondary-fixed-variant": "#3f465c",
+                        "secondary-fixed": "#dae2fd",
+                        "inverse-surface": "#2d3133",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#271900",
+                        "primary": "#006d3e",
+                        "on-background": "#191c1e",
+                        "on-primary-container": "#00683b",
+                        "surface-container-high": "#e6e8ea",
+                        "surface-container": "#eceef0",
+                        "tertiary": "#7c5800",
+                        "outline-variant": "#bacbbc",
+                        "primary-fixed-dim": "#00e388",
+                        "primary-container": "#00f090",
+                        "on-error": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#775400",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#58ffa5",
+                        "secondary-container": "#dae2fd",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#ffdea8",
+                        "surface": "#f7f9fb",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-tertiary-fixed-variant": "#5e4200",
+                        "on-primary-fixed-variant": "#00522e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "input-gap": "8px",
+                        "base": "4px",
+                        "gutter": "16px",
+                        "card-padding": "16px",
+                        "container-margin": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "odds-mobile": ["Inter"],
+                        "metadata": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "display-odds": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "odds-mobile": ["18px", { "lineHeight": "24px", "fontWeight": "700" }],
+                        "metadata": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "headline-sm": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "display-odds": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f7f9fb; }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased h-screen flex overflow-hidden">
+<!-- SideNavBar (Desktop) -->
+<nav class="hidden md:flex flex-col py-6 bg-surface-container-lowest dark:bg-inverse-surface text-primary dark:text-inverse-primary font-body-md text-body-md h-screen w-64 fixed left-0 top-0 border-r border-outline-variant dark:border-outline flat no shadows transition-all duration-200 ease-in-out z-40">
+<div class="px-gutter mb-8">
+<h1 class="text-headline-sm font-headline-sm text-on-surface">ProBet</h1>
+</div>
+<!-- Header Info -->
+<div class="px-gutter mb-6 flex items-center space-x-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A minimalist profile avatar illustration of a user in a professional light mode setting, featuring clean lines and a subtle gradient background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEQqGRnTBe4kbu1J7ERW7TZlKP8CWr3UqJUSLGj8U5eiZNCovhcPNNJYaH3scaUParPej9-QJN3LBDN2Q_O4rDjKQJeugCwD0iqwLsCv8aStNN7ad9WqaFukoOrM3ne-yUJzgswJ8rqqJEYN1j0P7WWkbydFhkAVl5FAZAXn9gUrYXvFDcYjfkk4KXErK7i4XuJZyvGqTcf5nIkFXVIFp2YRc-XvtuGIypPjM3Vd7Su3JbXPh-UUe0"/>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm text-on-surface">Premium Member</p>
+<p class="font-metadata text-metadata text-on-surface-variant flex items-center"><span class="material-symbols-outlined text-[14px] mr-1 text-primary">verified</span>Verified Account</p>
+</div>
+</div>
+<ul class="flex-1 space-y-2 px-2">
+<li>
+<a class="flex items-center px-4 py-3 rounded-lg text-on-surface-variant dark:text-on-secondary-container hover:bg-surface-container-high dark:hover:bg-secondary-container/20 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined mr-3">sports_soccer</span>
+                    Sports
+                </a>
+</li>
+<li>
+<a class="flex items-center px-4 py-3 rounded-lg text-on-surface-variant dark:text-on-secondary-container hover:bg-surface-container-high dark:hover:bg-secondary-container/20 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined mr-3">casino</span>
+                    Casino
+                </a>
+</li>
+<li>
+<a class="flex items-center px-4 py-3 rounded-lg text-on-surface-variant dark:text-on-secondary-container hover:bg-surface-container-high dark:hover:bg-secondary-container/20 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined mr-3">receipt_long</span>
+                    My Bets
+                </a>
+</li>
+<li>
+<a class="flex items-center px-4 py-3 rounded-lg text-primary font-bold border-r-4 border-primary bg-primary-container/10 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined mr-3" style="font-variation-settings: 'FILL' 1;">person</span>
+                    Account
+                </a>
+</li>
+</ul>
+<div class="px-gutter mt-auto pt-6 border-t border-outline-variant space-y-2">
+<a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined mr-3">settings</span>
+                Settings
+            </a>
+<a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined mr-3">headset_mic</span>
+                Support
+            </a>
+<button class="w-full mt-4 py-2 px-4 bg-surface-container-high text-on-surface font-headline-sm text-headline-sm rounded hover:bg-surface-variant transition-colors border border-outline-variant">
+                Refer a Friend
+            </button>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 md:ml-64 h-screen overflow-y-auto bg-background">
+<!-- TopNavBar (Mobile Only) -->
+<header class="md:hidden flex justify-between items-center px-gutter w-full sticky top-0 z-50 bg-surface dark:bg-surface h-16 border-b border-outline-variant dark:border-outline flat no shadows">
+<h1 class="text-headline-lg font-headline-lg text-primary dark:text-inverse-primary tracking-tight">ProBet</h1>
+<div class="flex items-center space-x-4">
+<button class="text-primary dark:text-inverse-primary font-body-md text-body-md hover:bg-surface-container-low transition-colors cursor-pointer active:scale-95 px-3 py-1 rounded">Deposit</button>
+<span class="text-secondary dark:text-secondary-fixed-dim font-body-md text-body-md">Balance: $1,250.00</span>
+</div>
+</header>
+<div class="p-4 md:p-container-margin max-w-5xl mx-auto space-y-6">
+<h2 class="font-display-odds text-display-odds text-on-surface mb-6">Account Overview</h2>
+<!-- Balance & Actions Bento -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<!-- Main Balance Card -->
+<div class="md:col-span-2 bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between">
+<div>
+<p class="font-metadata text-metadata text-on-surface-variant uppercase tracking-wider mb-2">Total Balance</p>
+<h3 class="font-display-odds text-[40px] leading-[48px] text-on-surface font-bold tracking-tight">$1,250.00</h3>
+<p class="font-body-md text-body-md text-secondary mt-1">Available to withdraw: $1,050.00</p>
+</div>
+<div class="flex space-x-4 mt-8">
+<button class="flex-1 bg-primary text-on-primary font-headline-sm text-headline-sm py-4 rounded-lg hover:bg-primary-container hover:text-on-primary-container transition-colors active:scale-95 flex items-center justify-center">
+<span class="material-symbols-outlined mr-2">add_circle</span>
+                            Deposit
+                        </button>
+<button class="flex-1 bg-surface-container text-on-surface font-headline-sm text-headline-sm py-4 rounded-lg border border-outline-variant hover:bg-surface-container-high transition-colors active:scale-95 flex items-center justify-center">
+<span class="material-symbols-outlined mr-2">account_balance_wallet</span>
+                            Withdraw
+                        </button>
+</div>
+</div>
+<!-- Status & Quick Stats -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col space-y-4">
+<div class="flex items-center justify-between pb-4 border-b border-outline-variant">
+<div>
+<p class="font-metadata text-metadata text-on-surface-variant mb-1">Account Status</p>
+<div class="flex items-center text-primary font-headline-sm text-headline-sm">
+<span class="material-symbols-outlined mr-1" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                Fully Verified
+                            </div>
+</div>
+</div>
+<div>
+<p class="font-metadata text-metadata text-on-surface-variant mb-1">Active Bets</p>
+<p class="font-headline-sm text-headline-sm text-on-surface">3 Pending</p>
+</div>
+<div>
+<p class="font-metadata text-metadata text-on-surface-variant mb-1">Bonus Funds</p>
+<p class="font-headline-sm text-headline-sm text-on-surface">$200.00</p>
+</div>
+</div>
+</div>
+<!-- Recent Activity List -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+<div class="p-4 border-b border-outline-variant bg-surface flex justify-between items-center">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Recent History</h4>
+<button class="font-metadata text-metadata text-primary hover:underline">View All</button>
+</div>
+<div class="divide-y divide-outline-variant">
+<!-- Transaction Row -->
+<div class="p-4 flex items-center justify-between hover:bg-surface-bright transition-colors cursor-pointer">
+<div class="flex items-center space-x-4">
+<div class="w-10 h-10 rounded bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm text-on-surface">Deposit</p>
+<p class="font-metadata text-metadata text-secondary">Today, 14:30</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-headline-sm text-headline-sm text-primary">+$500.00</p>
+<p class="font-metadata text-metadata text-on-surface-variant">Completed</p>
+</div>
+</div>
+<!-- Bet Row -->
+<div class="p-4 flex items-center justify-between hover:bg-surface-bright transition-colors cursor-pointer">
+<div class="flex items-center space-x-4">
+<div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined">sports_soccer</span>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm text-on-surface">Man Utd vs Arsenal</p>
+<p class="font-metadata text-metadata text-secondary">Yesterday, 20:00</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-headline-sm text-headline-sm text-on-surface">-$50.00</p>
+<p class="font-metadata text-metadata text-error">Lost</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

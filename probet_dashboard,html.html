@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ProBet - Home Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#5c647a",
+                    "inverse-on-surface": "#eff1f3",
+                    "surface-bright": "#f7f9fb",
+                    "surface-tint": "#006d3e",
+                    "inverse-primary": "#00e388",
+                    "on-secondary-fixed": "#131b2e",
+                    "surface-variant": "#e0e3e5",
+                    "error-container": "#ffdad6",
+                    "surface-container-low": "#f2f4f6",
+                    "tertiary-fixed-dim": "#f2be5f",
+                    "on-primary-fixed": "#00210f",
+                    "tertiary-container": "#ffca69",
+                    "secondary": "#565e74",
+                    "outline": "#6b7b6e",
+                    "surface-dim": "#d8dadc",
+                    "background": "#f7f9fb",
+                    "secondary-fixed-dim": "#bec6e0",
+                    "on-surface": "#191c1e",
+                    "on-surface-variant": "#3b4a3f",
+                    "on-secondary-fixed-variant": "#3f465c",
+                    "secondary-fixed": "#dae2fd",
+                    "inverse-surface": "#2d3133",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed": "#271900",
+                    "primary": "#006d3e",
+                    "on-background": "#191c1e",
+                    "on-primary-container": "#00683b",
+                    "surface-container-high": "#e6e8ea",
+                    "surface-container": "#eceef0",
+                    "tertiary": "#7c5800",
+                    "outline-variant": "#bacbbc",
+                    "primary-fixed-dim": "#00e388",
+                    "primary-container": "#00f090",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-container": "#775400",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed": "#58ffa5",
+                    "secondary-container": "#dae2fd",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed": "#ffdea8",
+                    "surface": "#f7f9fb",
+                    "on-error-container": "#93000a",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-tertiary-fixed-variant": "#5e4200",
+                    "on-primary-fixed-variant": "#00522e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "input-gap": "8px",
+                    "base": "4px",
+                    "gutter": "16px",
+                    "card-padding": "16px",
+                    "container-margin": "24px"
+            },
+            "fontFamily": {
+                    "body-md": [
+                            "Inter"
+                    ],
+                    "odds-mobile": [
+                            "Inter"
+                    ],
+                    "metadata": [
+                            "Inter"
+                    ],
+                    "headline-sm": [
+                            "Inter"
+                    ],
+                    "display-odds": [
+                            "Inter"
+                    ],
+                    "headline-lg": [
+                            "Inter"
+                    ]
+            },
+            "fontSize": {
+                    "body-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "odds-mobile": [
+                            "18px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "metadata": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.01em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "headline-sm": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "display-odds": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-lg": [
+                            "20px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "600"
+                            }
+                    ]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #F8FAFC;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background flex h-screen overflow-hidden font-body-md text-body-md">
+<!-- SideNavBar (Desktop) -->
+<nav class="bg-surface-container-lowest dark:bg-inverse-surface text-primary dark:text-inverse-primary font-body-md text-body-md h-screen w-64 fixed left-0 top-0 border-r border-outline-variant dark:border-outline flat no shadows flex flex-col py-6 hidden md:flex z-50 transition-all duration-200 ease-in-out">
+<div class="px-6 mb-8 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-on-surface-variant">person</span>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-on-surface font-semibold">Premium Member</div>
+<div class="font-metadata text-metadata text-secondary">Verified Account</div>
+</div>
+</div>
+<ul class="flex-1 px-4 space-y-2">
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-primary font-bold border-r-4 border-primary bg-primary-container/10 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined">sports_soccer</span>
+<span>Sports</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant dark:text-on-secondary-container hover:bg-surface-container-high dark:hover:bg-secondary-container/20 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined">casino</span>
+<span>Casino</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant dark:text-on-secondary-container hover:bg-surface-container-high dark:hover:bg-secondary-container/20 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span>My Bets</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant dark:text-on-secondary-container hover:bg-surface-container-high dark:hover:bg-secondary-container/20 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined">person</span>
+<span>Account</span>
+</a>
+</li>
+</ul>
+<div class="px-6 mt-auto">
+<button class="w-full bg-primary text-on-primary py-2 rounded-lg font-headline-sm text-headline-sm mb-6 hover:bg-primary/90 transition-colors">
+                Refer a Friend
+            </button>
+<ul class="space-y-2">
+<li>
+<a class="flex items-center gap-3 text-secondary font-metadata text-metadata hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">settings</span>
+                        Settings
+                    </a>
+</li>
+<li>
+<a class="flex items-center gap-3 text-secondary font-metadata text-metadata hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">headset_mic</span>
+                        Support
+                    </a>
+</li>
+</ul>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 md:ml-64 flex flex-col h-screen overflow-hidden">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-surface text-primary dark:text-inverse-primary font-body-md text-body-md w-full h-16 border-b border-outline-variant dark:border-outline flat no shadows flex justify-between items-center px-gutter sticky top-0 z-50">
+<div class="flex items-center gap-8">
+<div class="text-headline-lg font-headline-lg text-primary dark:text-inverse-primary tracking-tight md:hidden">ProBet</div>
+<div class="hidden md:flex text-headline-lg font-headline-lg text-primary dark:text-inverse-primary tracking-tight">ProBet</div>
+<nav class="hidden md:flex gap-6">
+<a class="text-primary font-semibold border-b-2 border-primary pb-1 cursor-pointer active:scale-95" href="#">Live</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:bg-surface-container-low transition-colors cursor-pointer active:scale-95 px-2 py-1 rounded" href="#">Promotions</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:bg-surface-container-low transition-colors cursor-pointer active:scale-95 px-2 py-1 rounded" href="#">VIP</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="font-metadata text-metadata text-secondary">Balance: $1,250.00</div>
+<button class="bg-primary text-on-primary px-4 py-2 rounded font-headline-sm text-headline-sm hover:bg-primary/90 transition-colors">Deposit</button>
+</div>
+</header>
+<!-- Scrollable Content -->
+<div class="flex-1 overflow-y-auto p-container-margin grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Center Canvas (9 columns on desktop) -->
+<div class="md:col-span-12 lg:col-span-9 space-y-8">
+<!-- Bento Header Banner -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-6 relative overflow-hidden flex flex-col justify-end min-h-[200px]">
+<div class="absolute inset-0 bg-cover bg-center opacity-20" data-alt="A dynamic, high-contrast digital illustration of a soccer player striking a ball, rendered in a minimalist professional style with sharp angles and a neon green and slate color palette. The lighting is crisp and modern, creating a fintech-like aesthetic for a sports betting platform." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAtd3bHwQrq84mEUFjUWmTufVizAttA_h1tHH6py4XJCPhRGEzc5n6TKwZkYtsB-3Aoz255u-5L50gv5GJMY7aRx79ZeRINd8Zh_WHqR1SaPOEjzA6O4qmoQJrUQFqaBnw5v-Rf8tcNRDXNwPojzjp89rjnSbbubuxhQNcVLcjmJ5p_QiqfPv9o-oIy09baG4G4sL3L2HRNG2_f0RRslm-m3as0gwvC2QozNgEbb0-CjIzus9bHaseF')"></div>
+<div class="relative z-10">
+<span class="bg-primary-container text-on-primary-container px-2 py-1 rounded text-xs font-bold uppercase tracking-wider mb-2 inline-block">Live Now</span>
+<h1 class="font-display-odds text-display-odds text-on-surface mb-2">Premier League Super Sunday</h1>
+<p class="text-secondary font-body-md text-body-md mb-4">Boosted odds on all match outcomes until kickoff.</p>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-headline-sm text-headline-sm hover:bg-primary/90 transition-colors">Bet Now</button>
+</div>
+</div>
+<!-- Featured Sports (Bento Grid) -->
+<div>
+<div class="flex justify-between items-end mb-4">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Featured Matches</h2>
+<a class="text-primary font-metadata text-metadata hover:underline" href="#">View All</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Match Card 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-card-padding">
+<div class="flex justify-between items-center mb-4">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-metadata text-metadata text-secondary">In-Play • 65'</span>
+</div>
+<span class="material-symbols-outlined text-secondary">sports_soccer</span>
+</div>
+<div class="flex justify-between items-center mb-6">
+<div class="font-headline-sm text-headline-sm text-on-surface">Arsenal</div>
+<div class="font-display-odds text-display-odds text-primary">2 - 1</div>
+<div class="font-headline-sm text-headline-sm text-on-surface text-right">Chelsea</div>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<button class="bg-surface-container-low hover:bg-surface-variant text-on-surface py-2 rounded flex flex-col items-center transition-colors">
+<span class="font-metadata text-metadata text-secondary mb-1">1</span>
+<span class="font-headline-sm text-headline-sm font-bold">1.45</span>
+</button>
+<button class="bg-surface-container-low hover:bg-surface-variant text-on-surface py-2 rounded flex flex-col items-center transition-colors">
+<span class="font-metadata text-metadata text-secondary mb-1">X</span>
+<span class="font-headline-sm text-headline-sm font-bold">3.80</span>
+</button>
+<button class="bg-surface-container-low hover:bg-surface-variant text-on-surface py-2 rounded flex flex-col items-center transition-colors">
+<span class="font-metadata text-metadata text-secondary mb-1">2</span>
+<span class="font-headline-sm text-headline-sm font-bold">5.20</span>
+</button>
+</div>
+</div>
+<!-- Match Card 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-card-padding">
+<div class="flex justify-between items-center mb-4">
+<span class="font-metadata text-metadata text-secondary">Today • 20:00</span>
+<span class="material-symbols-outlined text-secondary">sports_basketball</span>
+</div>
+<div class="flex justify-between items-center mb-6">
+<div class="font-headline-sm text-headline-sm text-on-surface">Lakers</div>
+<div class="font-metadata text-metadata text-secondary">vs</div>
+<div class="font-headline-sm text-headline-sm text-on-surface text-right">Warriors</div>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<button class="bg-surface-container-low hover:bg-surface-variant text-on-surface py-2 rounded flex justify-between px-4 items-center transition-colors">
+<span class="font-metadata text-metadata text-secondary">LAL</span>
+<span class="font-headline-sm text-headline-sm font-bold">1.90</span>
+</button>
+<button class="bg-surface-container-low hover:bg-surface-variant text-on-surface py-2 rounded flex justify-between px-4 items-center transition-colors">
+<span class="font-metadata text-metadata text-secondary">GSW</span>
+<span class="font-headline-sm text-headline-sm font-bold">1.90</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Casino Section (Horizontal Scroll) -->
+<div>
+<div class="flex justify-between items-end mb-4">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Popular Casino</h2>
+<a class="text-primary font-metadata text-metadata hover:underline" href="#">Lobby</a>
+</div>
+<div class="flex gap-4 overflow-x-auto no-scrollbar pb-4">
+<!-- Game 1 -->
+<div class="min-w-[160px] bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden group cursor-pointer">
+<div class="h-24 bg-surface-variant relative overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-300" data-alt="A sleek, minimalist illustration of a roulette wheel viewed from above, using a restricted palette of deep slate, pristine white, and bright neon green accents to align with a professional fintech betting aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBL-Emry9aioJluRH0S_f-b9MRzJFZDrr0Ic8d8z5KInkt9qJMPtsOLnkR3L-D_VcHo2UM0JmwTlZ46LUkd9icjZ0aEj2xJyx8hBEopOJvyiThKHtBCwjiM9I0FoUs0QLz4JLkohb1j0PiSzoUYRgkRov_r9qEVPHr3UbRS2ZTWhwD_P9Ip4wm-nvoAmJsCqThGSXGT0UwonC8G0NOvKW-vqZGsEl5QcGhUlAmuxlCICAAB-fn1Jfjd')"></div>
+</div>
+<div class="p-3">
+<div class="font-headline-sm text-headline-sm text-on-surface truncate">Neon Roulette</div>
+<div class="font-metadata text-metadata text-secondary">Live Dealer</div>
+</div>
+</div>
+<!-- Game 2 -->
+<div class="min-w-[160px] bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden group cursor-pointer">
+<div class="h-24 bg-surface-variant relative overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-300" data-alt="A modern, high-contrast depiction of blackjack cards laid on a clean, light-colored table, emphasizing a professional, trustworthy, and minimalist design language suitable for serious bettors." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA1nkES1O3c_fhszervTHJvDG0e6xwdlhzB0hStMQaueTWuVL_Qb_vEZW_G4HQoRC2xFoszHvTonyjOa3JwmOifOD9qaLtmw_1LkSSisDEqvnuyRpLIp-wDnlAOdxDD_LAGjAiwcEbD1oOg8Bt-fibJrEmGeXX2j-vB7bFb7MEDtXf5qP7ebS7-r6VPIbLN9rtFHhfQL4sEAj_HImjsvMWkpLdn9SereEcCT-GqmQelvIn4OJD_UUgH')"></div>
+</div>
+<div class="p-3">
+<div class="font-headline-sm text-headline-sm text-on-surface truncate">Pro Blackjack</div>
+<div class="font-metadata text-metadata text-secondary">Table Game</div>
+</div>
+</div>
+<!-- Game 3 -->
+<div class="min-w-[160px] bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden group cursor-pointer">
+<div class="h-24 bg-surface-variant relative overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-300" data-alt="An abstract, minimalist representation of slot machine reels spinning, using geometric shapes and a stark color palette of slate and neon green to convey speed and reliability in a light-mode interface." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDqn8W7Uygos5rOmz5BW5TlUEzJWiTlijYpdiCvsujzmFoDveP00B1_9Hd4_bYdGnErW15gkBuZJcCBlM5wU-EMTkvLo2iSxyt1NcVJlb-22AFzv1apBo8ria430vv5MBTPzr5o-be0HncmD2kP2iUAJkeHcJ7fdGnVe8640_M33Qd5W5jRpDzjn-YoD2j9IoIaJx3LMTNeWUSwYVGP9nkCIMh87dEUOtfIBPCsujRXbl-NMiLl9E4T')"></div>
+</div>
+<div class="p-3">
+<div class="font-headline-sm text-headline-sm text-on-surface truncate">Cyber Slots</div>
+<div class="font-metadata text-metadata text-secondary">Jackpot</div>
+</div>
+</div>
+<!-- Game 4 -->
+<div class="min-w-[160px] bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden group cursor-pointer">
+<div class="h-24 bg-surface-variant relative overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-300" data-alt="A refined, minimalist visualization of a baccarat table setup, rendered with clean lines, ample whitespace, and subtle neon green highlights against a light background for a premium feel." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDZSidIAlvipd0bxIocQNF2jcCbhuc1_kNfWLMuUHs4FDLSiFuCZJAHDXT4FDNlBuQX_H2PCPVuy3if2PghMrf0H3lOIJrGGP7ErduLQ2H_pb1idiipFZCdUuj239crVP_wOlY0oUUI76YMfIoNqkGG6E0o8U_9VSr3VW4xOSUfqjUOiaQ2GhM44WJylVDtawTWh_n2JzLYVQRVvb3XD7LR-uJZiuxJIAHVEnXXbCd5cvFQ7qProOCU')"></div>
+</div>
+<div class="p-3">
+<div class="font-headline-sm text-headline-sm text-on-surface truncate">Baccarat Elite</div>
+<div class="font-metadata text-metadata text-secondary">Live Dealer</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- SideNavBar (Bet Slip - Desktop Right) -->
+<aside class="bg-surface-container-low dark:bg-surface-container text-primary dark:text-inverse-primary font-metadata text-metadata font-headline-sm text-headline-sm h-screen w-80 fixed right-0 top-0 border-l border-outline-variant dark:border-outline shadow-sm flex flex-col z-40 hidden lg:flex transition-transform duration-300">
+<div class="p-4 border-b border-outline-variant flex justify-between items-center bg-surface-container-lowest">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Your Selections</h3>
+<p class="font-metadata text-metadata text-secondary">0 Active Bets</p>
+</div>
+<span class="material-symbols-outlined text-secondary">shopping_cart</span>
+</div>
+<div class="flex-1 flex flex-col items-center justify-center p-6 text-center text-secondary">
+<span class="material-symbols-outlined text-4xl mb-4 opacity-50">receipt_long</span>
+<p class="font-body-md text-body-md">Your bet slip is empty.</p>
+<p class="font-metadata text-metadata mt-2">Click on odds to add selections.</p>
+</div>
+</aside>
+</body></html>
